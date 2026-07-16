@@ -1,0 +1,4 @@
+interface:
+  display_name: "创造性AI"
+  short_description: "探索、比较并推进写作、研究与产品设计中的高质量创意方向"
+  default_prompt: "Use $creative-ai to explore at least five genuinely different directions, compare them, recommend the strongest options, and wait for my choice before proceeding."
